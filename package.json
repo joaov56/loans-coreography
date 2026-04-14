@@ -1,0 +1,16 @@
+{
+  "name": "coreography",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "loan":         "npm run dev --workspace=packages/loan-service",
+    "credit":       "npm run dev --workspace=packages/credit-service",
+    "fraud":        "npm run dev --workspace=packages/fraud-service",
+    "approval":     "npm run dev --workspace=packages/approval-service",
+    "disbursement": "npm run dev --workspace=packages/disbursement-service",
+    "notification": "npm run dev --workspace=packages/notification-service"
+  }
+}
